@@ -1,0 +1,1 @@
+Welcome to the VideoPlatform20180606 wiki!![](https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1531806268307&di=34acfc3d5809a11c9d2fdf9f5f28256e&imgtype=0&src=http%3A%2F%2Fc.hiphotos.baidu.com%2Fimage%2Fpic%2Fitem%2F72f082025aafa40f99d4e82aa764034f78f01932.jpg)
